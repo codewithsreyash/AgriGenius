@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# datasets & large binaries (regenerate via download_*.py / train_*.py)
+data/*
+!data/class_names.json
+!data/disease_information.json
+models/disease_pipeline_optimized.pkl
+outputs/features/*.npz
+*.tar.gz
+
+# logs & runtime artifacts
+*.log
+flagged/
+.streamlit/secrets.toml
+
+# OS / editor
+.DS_Store
+Thumbs.db

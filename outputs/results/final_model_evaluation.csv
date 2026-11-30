@@ -1,0 +1,5 @@
+Model,Task,Test Accuracy (%),Macro Precision,Macro Recall,Macro F1 Score,Weighted F1,Top-3 Accuracy (%)
+MobileNetV2 TFLite (DEPLOYED DEEP CLASSIFIER),38-Class Deep Disease Classification,89.69,0.9177,0.8927,0.8943,0.8967,99.14
+Random Forest,38-Class Handcrafted Feature Classifier (DEPLOYED BASELINE),80.67,0.8029,0.7252,0.748,0.7995,93.0
+Decision Tree,38-Class Baseline Tree,55.88,0.4975,0.4887,0.4918,0.5588,57.3
+Support Vector Machine,38-Class Kernel Machine,75.99,0.6899,0.66,0.6659,0.7497,92.34

@@ -1,0 +1,36 @@
+2026-11-30 03:42:38.141136: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-30 03:42:39.170092: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Dataset manifest: 54305 images across 38 classes (saved to outputs\results\dataset_manifest.json)
+Image splits -> Train: 38013, Val: 8146, Test: 8146
+Deep eval sample: 1503 images from the locked test split
+C:\Python39\lib\site-packages\tensorflow\lite\python\interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+TFLite input: [  1 224 224   3] <class 'numpy.float32'> | output: [ 1 38] <class 'numpy.float32'>
+  original 0/1503 (0s)
+  original 320/1503 (2s)
+  original 640/1503 (4s)
+  original 960/1503 (6s)
+  original 1280/1503 (8s)
+  original DONE: acc=89.69% macroF1=0.8943 top3=99.14%
+  variant hflip: acc=88.62%
+  variant rot15: acc=69.39%
+  variant rot-15: acc=69.93%
+  variant bright: acc=93.68%
+  variant dark: acc=80.31%
+  variant blur: acc=77.91%
+
+Deep model evaluation saved.
+{
+  "n_images": 1503,
+  "accuracy": 0.8968729208250167,
+  "macro_precision": 0.9176586271499679,
+  "macro_recall": 0.8926773455377576,
+  "macro_f1": 0.8942970494451736,
+  "weighted_f1": 0.896656268995024,
+  "top3_accuracy": 0.9913506320691949
+}

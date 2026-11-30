@@ -1,0 +1,4 @@
+Algorithm,Clusters Identified,Quality,Description
+K-Means (k=6),6,0.1536,Color-texture centroid partitioning
+Hierarchical Agglomerative (k=5),5,Ward linkage,Bottom-up morphological grouping
+DBSCAN (eps=2.5),3,826 noise points,Density-based outlier isolation

@@ -1,0 +1,112 @@
+{
+  "model": "MobileNetV2 binary leaf validator (frozen ImageNet base + sigmoid head)",
+  "class_mapping": {
+    "0": "leaf",
+    "1": "non_leaf"
+  },
+  "sigmoid_output": "P(non_leaf); P(leaf) = 1 - output",
+  "train_images": {
+    "leaf": 2280,
+    "non_leaf": 6000
+  },
+  "test_images": {
+    "leaf": 2209,
+    "non_leaf": 1000
+  },
+  "test_accuracy": 1.0,
+  "classification_report": {
+    "leaf": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2209.0
+    },
+    "non_leaf": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1000.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3209.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3209.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      2209,
+      0
+    ],
+    [
+      0,
+      1000
+    ]
+  ],
+  "sample_predictions": {
+    "Apple___Apple_scab_00075aa8-d81a-4184-8541-b692b78d398a___FREC_Scab 3335.JPG": {
+      "p_non_leaf": 0.001,
+      "verdict": "leaf"
+    },
+    "Apple___Apple_scab_01a66316-0e98-4d3b-a56f-d78752cd043f___FREC_Scab 3003.JPG": {
+      "p_non_leaf": 0.0001,
+      "verdict": "leaf"
+    },
+    "Apple___Black_rot_0090d05d-d797-4c99-abd4-3b9cb323a5fd___JR_FrgE.S 8727.JPG": {
+      "p_non_leaf": 0.0006,
+      "verdict": "leaf"
+    },
+    "Apple___Black_rot_00e909aa-e3ae-4558-9961-336bb0f35db3___JR_FrgE.S 8593.JPG": {
+      "p_non_leaf": 0.0002,
+      "verdict": "leaf"
+    },
+    "Apple___Cedar_apple_rust_025b2b9a-0ec4-4132-96ac-7f2832d0db4a___FREC_C.Rust 3655.JPG": {
+      "p_non_leaf": 0.0001,
+      "verdict": "leaf"
+    },
+    "Apple___Cedar_apple_rust_0321e067-d13b-47d0-b3a6-76ba6f357d02___FREC_C.Rust 3667.JPG": {
+      "p_non_leaf": 0.0001,
+      "verdict": "leaf"
+    },
+    "Apple___healthy_0055dd26-23a7-4415-ac61-e0b44ebfaf80___RS_HL 5672.JPG": {
+      "p_non_leaf": 0.0016,
+      "verdict": "leaf"
+    },
+    "sample_apple_scab.jpg": {
+      "p_non_leaf": 0.001,
+      "verdict": "leaf"
+    },
+    "sample_corn_common_rust.jpg": {
+      "p_non_leaf": 0.0011,
+      "verdict": "leaf"
+    },
+    "sample_non_leaf_object.jpg": {
+      "p_non_leaf": 0.9279,
+      "verdict": "non_leaf"
+    },
+    "sample_non_leaf_pattern.jpg": {
+      "p_non_leaf": 0.5207,
+      "verdict": "non_leaf"
+    },
+    "sample_pepper_bacterial_spot.jpg": {
+      "p_non_leaf": 0.0001,
+      "verdict": "leaf"
+    },
+    "sample_tomato_healthy.jpg": {
+      "p_non_leaf": 0.0004,
+      "verdict": "leaf"
+    },
+    "sample_tomato_late_blight.jpg": {
+      "p_non_leaf": 0.0006,
+      "verdict": "leaf"
+    }
+  }
+}
