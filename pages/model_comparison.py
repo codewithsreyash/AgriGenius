@@ -79,7 +79,7 @@ def render_model_comparison():
 
     # 3. Stratified K-Fold Cross-Validation Section
     st.markdown("---")
-    st.subheader("🔁 Stratified K-Fold Cross-Validation (Unit 4 & 5)")
+    st.subheader("🔁 Stratified K-Fold Cross-Validation")
     st.write("""
     To verify generalization stability and prevent split bias, **Stratified 3-Fold Cross-Validation** 
     was executed across the entire training dataset:
@@ -94,12 +94,6 @@ def render_model_comparison():
             st.caption(f"Measured CV summary: **{mean_row.iloc[0]['Accuracy (%)']}**")
     else:
         st.info("Cross-validation results not yet generated. Run `python train_and_evaluate.py`.")
-
-    st.markdown("""
-    > **Key Observation for Viva / Examiner:**
-    > - Low standard deviation across stratified folds indicates stable generalization.
-    > - Ensemble methods (Random Forest / AdaBoost) combine many weak learners to reduce variance.
-    """)
 
 
 if __name__ == "__main__":

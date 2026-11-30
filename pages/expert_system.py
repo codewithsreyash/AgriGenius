@@ -21,7 +21,7 @@ def render_expert_system():
         <div style="background: linear-gradient(135deg, #14532d 0%, #166534 60%, #15803d 100%); padding: 22px 26px; border-radius: 12px; color: white; margin-bottom: 22px; box-shadow: 0 4px 12px rgba(20, 83, 45, 0.15);">
             <h2 class="banner-title" style="color: #ffffff !important; margin: 0; font-size: 24px; font-weight: 800;">🌾 Agricultural Expert System & Decision Support</h2>
             <p class="banner-sub" style="color: #dcfce7 !important; margin: 4px 0 0 0; font-size: 13.5px; font-weight: 500;">
-                Unit 1 Curriculum Alignment: Knowledge Representation, Production Rules & Forward-Chaining Inference
+                Knowledge Representation, Production Rules & Forward-Chaining Inference
             </p>
         </div>
     """, unsafe_allow_html=True)
@@ -29,7 +29,7 @@ def render_expert_system():
     expert_system = AgriculturalExpertSystem()
 
     st.markdown("""
-    ### 🧠 How the Expert System Works (AIML Unit 1 Theory)
+    ### 🧠 How the Expert System Works
     An **Expert System** emulates the decision-making ability of a human specialist (e.g. Senior Agronomist).
     It separates **Domain Knowledge** from the **Inference Mechanism**:
     1. **Knowledge Base (KB):** Declarative facts representing phytopathology profiles, pathogen behaviors, 

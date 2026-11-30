@@ -202,10 +202,10 @@ def main():
         "📊 Model Comparison & Benchmark",
         "🌿 Dataset Exploration & Analytics",
         "📈 Model Evaluation & Examination Graphs",
-        "🧩 PCA & Unsupervised Learning (Unit 6)",
-        "🚜 Agricultural Expert System (Unit 1)",
+        "🧩 PCA & Unsupervised Learning",
+        "🚜 Agricultural Expert System",
         "📜 Prediction History Audit Log",
-        "🧭 AI Search Demo (A* Navigation - Unit 2)"
+        "🧭 AI Search Demo (A* Navigation)"
     ]
 
     selected_page = st.sidebar.radio(
@@ -229,7 +229,6 @@ def main():
                 <div><b>Features:</b> 29 (24 Color + 5 GLCM)</div>
                 <div><b>Deep Model:</b> MobileNetV2 TFLite (measured)</div>
                 <div><b>ML Baseline:</b> Real-data RF/DT/SVM (measured)</div>
-                <div><b>Syllabus:</b> Units 1, 2, 4, 5, 6</div>
             </div>
         </div>
     """, unsafe_allow_html=True)
@@ -251,13 +250,13 @@ def main():
         render_dataset_analysis()
     elif selected_page == "📈 Model Evaluation & Examination Graphs":
         render_model_evaluation()
-    elif selected_page == "🧩 PCA & Unsupervised Learning (Unit 6)":
+    elif selected_page == "🧩 PCA & Unsupervised Learning":
         render_unsupervised_learning()
-    elif selected_page == "🚜 Agricultural Expert System (Unit 1)":
+    elif selected_page == "🚜 Agricultural Expert System":
         render_expert_system()
     elif selected_page == "📜 Prediction History Audit Log":
         render_prediction_history()
-    elif selected_page == "🧭 AI Search Demo (A* Navigation - Unit 2)":
+    elif selected_page == "🧭 AI Search Demo (A* Navigation)":
         render_ai_search_demo()
 
 

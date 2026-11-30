@@ -96,7 +96,7 @@ def render_dashboard():
                         <div><b>2. 29-Feature Extraction:</b> Quantifies 24 RGB histogram bins (chlorosis/necrosis) + 5 GLCM texture metrics.</div>
                         <div><b>3. Deep Classification Engine:</b> Single verified MobileNetV2 TFLite model evaluates 38 disease categories with softmax probability ranking.</div>
                         <div><b>4. Uncertainty & Outlier Guard:</b> Uses Nearest-Neighbor Euclidean distance to flag unfamiliar leaf samples.</div>
-                        <div><b>5. Agricultural Expert System (Unit 1):</b> Forward-chaining rule engine generating cultural and IPM recommendations.</div>
+                        <div><b>5. Agricultural Expert System:</b> Forward-chaining rule engine generating cultural and IPM recommendations.</div>
                     </div>
                 </div>
             """, unsafe_allow_html=True)
@@ -115,19 +115,6 @@ def render_dashboard():
             if os.path.exists(eval_csv):
                 df_eval = pd.read_csv(eval_csv)
                 st.dataframe(df_eval, use_container_width=True, hide_index=True)
-
-        with st.container():
-            st.markdown("""
-                <div style="background-color: #f0fdf4; padding: 18px; border-left: 5px solid #16a34a; border-radius: 8px; margin-bottom: 18px; border: 1px solid #dcfce7;">
-                    <h4 style="margin: 0 0 8px 0; color: #14532d; font-size: 16px; font-weight: 700;">🔬 Practical Exam Evaluation Criteria</h4>
-                    <ul style="margin: 0; padding-left: 20px; font-size: 13px; color: #166534; line-height: 1.6;">
-                        <li><b>No Fabrication:</b> All displayed metrics are measured on the locked 15% PlantVillage test split; nothing is hardcoded.</li>
-                        <li><b>Zero Data Leakage:</b> Scalers and PCA fitted strictly on training data (SEED=42).</li>
-                        <li><b>Explainability:</b> 29 color & texture features directly map to biological plant pathology.</li>
-                        <li><b>Safety Guards:</b> Non-leaf rejection + Out-of-distribution distance checking.</li>
-                    </ul>
-                </div>
-            """, unsafe_allow_html=True)
 
         with st.container():
             st.markdown("#### 🕒 Recent Field Diagnosis Log")

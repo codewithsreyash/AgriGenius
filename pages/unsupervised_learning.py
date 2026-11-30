@@ -24,7 +24,7 @@ def render_unsupervised_learning():
         <div style="background: linear-gradient(135deg, #14532d 0%, #166534 60%, #15803d 100%); padding: 22px 26px; border-radius: 12px; color: white; margin-bottom: 22px; box-shadow: 0 4px 12px rgba(20, 83, 45, 0.15);">
             <h2 class="banner-title" style="color: #ffffff !important; margin: 0; font-size: 24px; font-weight: 800;">🧩 Unsupervised Learning & Dimensionality Reduction</h2>
             <p class="banner-sub" style="color: #dcfce7 !important; margin: 4px 0 0 0; font-size: 13.5px; font-weight: 500;">
-                Unit 6 Curriculum Alignment: PCA, K-Means Clustering, Hierarchical Linkage & DBSCAN Density Analysis
+                PCA, K-Means Clustering, Hierarchical Linkage & DBSCAN Density Analysis
             </p>
         </div>
     """, unsafe_allow_html=True)

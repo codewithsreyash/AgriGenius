@@ -17,7 +17,7 @@ from modules.ai_search import AStarGridSearch
 def render_ai_search_demo():
     st.markdown("""
         <div style="background: linear-gradient(135deg, #14532d 0%, #166534 60%, #15803d 100%); padding: 22px 26px; border-radius: 12px; color: white; margin-bottom: 22px; box-shadow: 0 4px 12px rgba(20, 83, 45, 0.15);">
-            <h2 class="banner-title" style="color: #ffffff !important; margin: 0; font-size: 24px; font-weight: 800;">🧭 AI Search Strategy: A* Algorithm (Unit 2 Syllabus)</h2>
+            <h2 class="banner-title" style="color: #ffffff !important; margin: 0; font-size: 24px; font-weight: 800;">🧭 AI Search Strategy: A* Algorithm</h2>
             <p class="banner-sub" style="color: #dcfce7 !important; margin: 4px 0 0 0; font-size: 13.5px; font-weight: 500;">
                 Educational Demonstration: Optimal Agricultural Logistics Navigation (Farmer's Field → Krishi Vigyan Kendra)
             </p>
@@ -26,7 +26,7 @@ def render_ai_search_demo():
 
     st.markdown("""
     ### 📐 Theoretical Foundations of A* Search
-    In Unit 2 of the AIML theory syllabus, **A* Search** is an informed best-first search algorithm combining:
+    **A* Search** is an informed best-first search algorithm combining:
     $$f(n) = g(n) + h(n)$$
     - **$g(n)$ (Path Cost):** The exact cost incurred to reach current node $n$ from the start state (Farmer's location).
     - **$h(n)$ (Heuristic Function):** The estimated cost from node $n$ to the goal state (Agricultural Assistance Center / KVK).

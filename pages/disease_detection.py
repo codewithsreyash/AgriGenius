@@ -225,7 +225,7 @@ def render_disease_detection():
 
     # SECTION 3: Agricultural Expert System (Unit 1 Syllabus)
     st.markdown("---")
-    st.markdown("### 🌾 Agricultural Expert System Advisory (Unit 1 Decision Support)")
+    st.markdown("### 🌾 Agricultural Expert System Advisory")
 
     rec = result.get("expert_recommendation", {})
     fired_rules = rec.get("fired_rules", [])
