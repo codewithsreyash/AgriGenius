@@ -9,6 +9,8 @@ venv/
 data/*
 !data/class_names.json
 !data/disease_information.json
+!data/test_samples/
+!data/test_samples/**
 models/disease_pipeline_optimized.pkl
 outputs/features/*.npz
 *.tar.gz

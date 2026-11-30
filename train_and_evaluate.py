@@ -387,6 +387,15 @@ def train_and_benchmark():
     joblib.dump(pipeline, "models/disease_pipeline_optimized.pkl", compress=3)
     print(f"Saved models/disease_pipeline_optimized.pkl (model={best_name})")
 
+    # Slim deployment artifact: only what runtime inference needs
+    # (NN unfamiliar-guard + scaler + thresholds), small enough for git hosting.
+    slim = {k: pipeline[k] for k in
+            ["nearest_model", "feature_scaler", "distance_threshold",
+             "label_encoder", "feature_names", "class_names", "test_metrics",
+             "model_name"] if k in pipeline}
+    joblib.dump(slim, "models/inference_artifacts.pkl", compress=3)
+    print("Saved models/inference_artifacts.pkl (slim inference artifact)")
+
     joblib.dump(trained_models["Decision Tree"], "models/decision_tree_model.pkl", compress=3)
     joblib.dump(trained_models["Support Vector Machine"], "models/svm_model.pkl", compress=3)
 

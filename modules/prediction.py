@@ -67,6 +67,9 @@ DISEASE_MODEL_PATH = os.path.join(BASE_DIR, "models", "plant_disease_model.tflit
 LEAF_MODEL_PATH = os.path.join(BASE_DIR, "models", "leaf_validation_model.keras")
 CLASSES_PATH = os.path.join(BASE_DIR, "data", "class_names.json")
 PIPELINE_PATH = os.path.join(BASE_DIR, "models", "disease_pipeline_optimized.pkl")
+# Slim deployment artifact (NN guard + scaler + thresholds only, ~23MB).
+# Used when the full 548MB training pipeline is not present (e.g. GitHub clone).
+GUARD_PATH = os.path.join(BASE_DIR, "models", "inference_artifacts.pkl")
 
 # Verified preprocessing contract for plant_disease_model.tflite
 # (confirmed empirically: [0,1] scaling yields correct confident predictions;
@@ -155,11 +158,12 @@ class AgriGeniusPredictor:
         return list(CLASS_NAMES_38)
 
     def _load_pipeline(self) -> Dict[str, Any]:
-        if os.path.exists(self.pipeline_path):
-            try:
-                return joblib.load(self.pipeline_path)
-            except Exception as e:
-                print(f"Error loading pipeline: {e}")
+        for path in (self.pipeline_path, GUARD_PATH):
+            if os.path.exists(path):
+                try:
+                    return joblib.load(path)
+                except Exception as e:
+                    print(f"Error loading pipeline {path}: {e}")
         return {}
 
     def _init_tflite(self):
