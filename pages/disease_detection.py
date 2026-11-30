@@ -84,7 +84,7 @@ def render_disease_detection():
                 selected_sample = os.path.join(sample_dir, sample_choice)
 
         # 1-Click Quick Select Buttons
-        st.markdown("<div style='font-size: 13px; font-weight: 600; color: #166534; margin: 10px 0 6px 0;'>⚡ Quick 1-Click Test Samples for Viva Demonstration:</div>", unsafe_allow_html=True)
+        st.markdown("<div style='font-size: 13px; font-weight: 600; color: #166534; margin: 10px 0 6px 0;'>⚡ Quick 1-Click Test Samples:</div>", unsafe_allow_html=True)
         qcols = st.columns(6)
         quick_samples = [
             ("sample_apple_scab.jpg", "🍎 Apple Scab"),
@@ -162,7 +162,7 @@ def render_disease_detection():
                         <b>Leaf Confidence:</b> {result.get('leaf_probability', 0.0)*100:.1f}% (Trained MobileNetV2 validator, threshold: 50%).
                     </p>
                     <div style="margin-top: 14px; padding: 12px; background: #fef2f2; border-radius: 8px; border: 1px solid #fecaca; font-size: 13px; color: #991b1b; line-height: 1.5;">
-                        🛡️ <b>Examiner Note:</b> AgriGenius strictly rejects non-agricultural objects (metal, furniture, documents, noise) to prevent black-box hallucinated diagnoses.
+                        🛡️ <b>Safety Note:</b> AgriGenius strictly rejects non-agricultural objects (metal, furniture, documents, noise) to prevent black-box hallucinated diagnoses.
                     </div>
                 </div>
             """, unsafe_allow_html=True)
@@ -223,7 +223,7 @@ def render_disease_detection():
             thresh = result["distance_threshold"]
             st.caption(f"📍 **Feature Distance:** Nearest training neighbor distance = `{dist:.2f}` (Threshold: `{thresh:.2f}`)")
 
-    # SECTION 3: Agricultural Expert System (Unit 1 Syllabus)
+    # SECTION 3: Agricultural Expert System
     st.markdown("---")
     st.markdown("### 🌾 Agricultural Expert System Advisory")
 

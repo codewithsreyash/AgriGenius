@@ -187,11 +187,6 @@ def main():
             <p style="color: #2e7d32; font-size: 12px; margin: 0; font-weight: 600; letter-spacing: 0.02em;">
                 Plant Disease Intelligence System
             </p>
-            <div style="margin-top: 8px;">
-                <span style="background-color: #dcfce7; color: #166534; font-size: 11px; padding: 3px 10px; border-radius: 12px; font-weight: 700;">
-                    Practical Examination 2026
-                </span>
-            </div>
         </div>
     """, unsafe_allow_html=True)
 
@@ -205,7 +200,7 @@ def main():
         "🧩 PCA & Unsupervised Learning",
         "🚜 Agricultural Expert System",
         "📜 Prediction History Audit Log",
-        "🧭 AI Search Demo (A* Navigation)"
+        "🧭 AI Search Demo"
     ]
 
     selected_page = st.sidebar.radio(
@@ -235,7 +230,7 @@ def main():
 
     st.sidebar.markdown("""
         <div style="text-align: center; color: #94a3b8; font-size: 11px; margin-top: 20px;">
-            AgriGenius v2.0 • Practical Exam 2026
+            AgriGenius v2.0
         </div>
     """, unsafe_allow_html=True)
 
@@ -256,7 +251,7 @@ def main():
         render_expert_system()
     elif selected_page == "📜 Prediction History Audit Log":
         render_prediction_history()
-    elif selected_page == "🧭 AI Search Demo (A* Navigation)":
+    elif selected_page == "🧭 AI Search Demo":
         render_ai_search_demo()
 
 

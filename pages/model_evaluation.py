@@ -23,7 +23,7 @@ import seaborn as sns
 def render_model_evaluation():
     st.markdown("""
         <div style="background: linear-gradient(135deg, #14532d 0%, #166534 60%, #15803d 100%); padding: 22px 26px; border-radius: 12px; color: white; margin-bottom: 22px; box-shadow: 0 4px 12px rgba(20, 83, 45, 0.15);">
-            <h2 class="banner-title" style="color: #ffffff !important; margin: 0; font-size: 24px; font-weight: 800;">📈 Advanced Model Evaluation & Viva Analytics Suite</h2>
+            <h2 class="banner-title" style="color: #ffffff !important; margin: 0; font-size: 24px; font-weight: 800;">📈 Advanced Model Evaluation & Analytics Suite</h2>
             <p class="banner-sub" style="color: #dcfce7 !important; margin: 4px 0 0 0; font-size: 13.5px; font-weight: 500;">
                 Empirical Phytopathological Evaluation Matrices, ROC-AUC, Precision-Recall & Cross-Validation Curves
             </p>
@@ -46,7 +46,7 @@ def render_model_evaluation():
             st.image(top_cm_path, caption="Top 10 Most Challenging Pathologies", use_column_width=True)
 
         st.markdown("""
-        > **Examiner Interpretation:**
+        > **Interpretation:**
         > - Strong diagonal dominance confirms high classification accuracy across most distinct diseases.
         > - Subtle misclassifications primarily occur between closely related fungal leaf spots 
         >   (e.g., `Tomato Early Blight` vs `Tomato Target Spot`), where chlorotic halos and necrotic rings 
